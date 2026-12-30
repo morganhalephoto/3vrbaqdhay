@@ -1,0 +1,13 @@
+{
+  "name": "evanmorales/heictojpg-heic-detect",
+  "description": "Detect HEIC images from their file header.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://heictojpg.run/blog/iphone-heic-wont-open-on-windows/",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "files": ["heic-detect.php"]
+  }
+}
